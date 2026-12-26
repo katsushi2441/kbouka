@@ -88,7 +88,7 @@ footer{padding:26px 0 36px;text-align:center;font-size:13px;color:var(--mut)}foo
       <button class="btn cp" type="button" data-copy="<?= e($share . "\n" . $url . '#ref=copy-kbouka') ?>">紹介文とURLをコピー</button>
       <span class="ok" hidden>コピーしました</span>
     </div>
-    <div class="btns"><a class="btn" href="kbouka.php">デモを開く</a></div>
+    <div class="btns"><a class="btn" href="kbouka.php">デモを開く</a> <a class="btn xb" href="https://kappstore.exbridge.jp/app.php?id=57f4b5573213f1c9#ref=kbouka-demo">導入版を見る</a></div>
     <p class="hint">架空の5つの建物の見本が入っています。あなた専用で、2日で消えます。建物の担当の画面にも切り替えられます。</p>
   </div>
   <img class="mascot" src="kbouka-mascot.png" width="240" height="240" alt="Kurage のマスコット">
