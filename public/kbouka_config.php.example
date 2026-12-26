@@ -1,0 +1,16 @@
+<?php
+/** Kurage 防火管理台帳 の設定。このファイルを kbouka_config.php という名前で、kbouka.php と同じ場所に置く。 */
+define('BK_ORG_NAME', '見本防災設備');                  // 画面と印刷に出す、消防設備会社（または建物を持つ会社）の名前
+define('BK_ORG_TEL', '');                               // 月の報告に出す電話番号
+define('BK_ORG_ADDR', '');                              // 月の報告に出す住所
+define('BK_PASS', '');                                  // 事務の合言葉。長いものを決めて書く（空のままでは入れない）
+// 建物の担当の合言葉は、台帳の画面で建物ごとに決める
+
+// AI（MCP）の窓口。空なら窓口は閉じている（docs/02_ai_mcp.md）
+define('BK_API_TOKEN', '');
+// 写真・PDF の1ファイルの大きさの上限（MB）。サーバーの upload_max_filesize と post_max_size もあわせて確かめる
+define('BK_FILE_MAX_MB', 10);
+// 画面の色（初めは #a84a2a）
+// define('BK_BRAND_COLOR', '#a84a2a');
+// データの置き場（初めは kbouka.php と同じ場所の kbouka_data/。公開フォルダの外に置けるなら、そのほうが安全）
+// define('BK_DATA_DIR', __DIR__ . '/kbouka_data');

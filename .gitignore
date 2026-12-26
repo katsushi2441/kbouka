@@ -1,0 +1,6 @@
+outputs/
+*.sqlite
+kbouka_data/
+public/kbouka_config.php
+__pycache__/
+.env
